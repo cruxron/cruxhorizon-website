@@ -1973,14 +1973,10 @@
         0 18px 48px rgba(0, 5, 14, 0.45);
     }
 
-    .vialvault-calculator-page .screenshot-gallery {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 360px));
+    .vialvault-calculator-page .phone-rail {
+      grid-template-columns: repeat(3, minmax(0, 300px));
       justify-content: center;
-      gap: 24px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
+      gap: 22px;
     }
 
     .vialvault-calculator-page .screenshot-card {
@@ -2102,12 +2098,8 @@
         grid-column: auto;
       }
 
-      .vialvault-calculator-page .screenshot-gallery {
-        grid-template-columns: 1fr;
-        max-width: 360px;
-        margin-left: auto;
-        margin-right: auto;
-        gap: 28px;
+      .vialvault-calculator-page .phone-rail {
+        grid-template-columns: repeat(2, minmax(0, 240px));
       }
 
       .vialvault-page .product-download-panel {
@@ -2631,6 +2623,21 @@
     }
 
     @media (max-width: 520px) {
+      .vialvault-calculator-page .phone-rail {
+        display: flex;
+        grid-template-columns: none;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 8px;
+        max-width: none;
+      }
+
+      .vialvault-calculator-page .phone-rail > li {
+        flex: 0 0 74%;
+        scroll-snap-align: center;
+      }
+
       .websites-page h1 {
         font-size: clamp(42px, 12vw, 64px);
         line-height: 0.98;
