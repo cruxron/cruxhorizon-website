@@ -430,10 +430,13 @@
 
     .home-page .featured-product-layout {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      align-items: stretch;
-      gap: 72px;
-      padding: 68px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(230px, 0.72fr);
+      grid-template-areas:
+        "intro phone"
+        "details phone";
+      align-items: center;
+      gap: 28px 40px;
+      padding: 48px 48px 44px 52px;
       border: var(--border-width) solid var(--border-strong);
       border-radius: 30px;
       background:
@@ -442,10 +445,69 @@
       box-shadow: var(--shadow-large);
     }
 
-    .home-page .featured-product-layout > div:first-child {
+    .home-page .featured-intro {
+      grid-area: intro;
+    }
+
+    .home-page .home-phone {
+      grid-area: phone;
+      margin: 0;
+      justify-self: center;
+    }
+
+    .home-page .featured-product-details {
+      grid-area: details;
+    }
+
+    .home-page .product-title-row,
+    .home-page .product-card-heading {
       display: flex;
-      flex-direction: column;
-      justify-content: center;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .home-page .product-title-row {
+      margin-bottom: 14px;
+    }
+
+    .home-page .product-title-row .product-category {
+      margin-bottom: 2px;
+    }
+
+    .home-page .product-title-row .featured-product-name,
+    .home-page .product-card-heading h3 {
+      margin-bottom: 0;
+    }
+
+    .home-page .product-mark {
+      display: block;
+      flex: 0 0 auto;
+      line-height: 0;
+    }
+
+    .home-page .product-mark img {
+      display: block;
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.06),
+        0 14px 32px rgba(0, 5, 14, 0.4);
+    }
+
+    .home-page .product-card-heading {
+      margin-bottom: 12px;
+    }
+
+    .home-page .product-card-heading .product-mark img {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+    }
+
+    .home-page section.featured-product {
+      padding-top: 64px;
+      padding-bottom: 76px;
     }
 
     .home-page .product-category,
@@ -545,6 +607,45 @@
 
     .store-badges--panel {
       margin-top: 0;
+    }
+
+    .phone-frame {
+      width: min(100%, 280px);
+      margin: 0 auto;
+      padding: 8px;
+      border-radius: 32px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        #07111f;
+      border: 1px solid rgba(158, 175, 195, 0.28);
+      box-shadow:
+        0 0 0 1px rgba(0, 0, 0, 0.45),
+        0 24px 50px rgba(0, 5, 14, 0.45);
+    }
+
+    .phone-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 24px;
+      background: #05080f;
+    }
+
+    .phone-caption {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    .storefront-note {
+      max-width: 640px;
+      margin: 22px auto 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
     }
 
     .home-page .benefit-list {
@@ -729,8 +830,12 @@
       box-shadow: 0 0 12px rgba(105, 177, 255, 0.6);
     }
 
+    .home-page .product-card .store-badges {
+      margin-top: 8px;
+    }
+
     .home-page .product-card .product-links {
-      margin-top: 4px;
+      margin-top: 18px;
     }
 
     .home-page .about {
@@ -874,6 +979,11 @@
         padding: var(--section-space-small) 0;
       }
 
+      .home-page section.featured-product {
+        padding-top: 48px;
+        padding-bottom: 56px;
+      }
+
       .home-page .product-grid,
       .home-page .about-layout,
       .home-page .featured-product-layout,
@@ -883,9 +993,18 @@
       }
 
       .home-page .featured-product-layout {
-        gap: 36px;
-        padding: 38px 28px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "intro"
+          "phone"
+          "details";
+        gap: 28px;
+        padding: 32px 22px;
         border-radius: 24px;
+      }
+
+      .home-page .home-phone .phone-frame {
+        width: min(100%, 240px);
       }
 
       .home-page .featured-product-details {
@@ -1146,11 +1265,11 @@
 
     .vialvault-page .product-hero {
       position: relative;
-      min-height: 820px;
+      min-height: 0;
       display: grid;
       place-items: center;
       overflow: hidden;
-      padding: 180px 0 130px;
+      padding: 124px 0 48px;
       text-align: center;
     }
 
@@ -1214,8 +1333,47 @@
       margin-left: 0;
     }
 
-    .vialvault-page .product-hero-layout.has-product-visual .product-actions {
+    .vialvault-page .product-hero-layout.has-product-visual .product-actions,
+    .vialvault-page .product-hero-layout.has-product-visual .store-badges--hero,
+    .vialvault-page .product-hero-layout.has-product-visual .product-availability {
       justify-content: flex-start;
+    }
+
+    .vialvault-page .hero-phone {
+      margin: 0;
+      justify-self: center;
+    }
+
+    .vialvault-page .hero-phone .phone-frame {
+      width: min(100%, 300px);
+    }
+
+    .vialvault-page .phone-rail {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .vialvault-page .phone-rail .phone-frame {
+      width: 100%;
+    }
+
+    .vialvault-page .product-screenshots {
+      border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
+    }
+
+    .vialvault-page .product-screenshots-heading {
+      margin: 0 auto 28px;
+      text-align: center;
+    }
+
+    .vialvault-page .product-screenshots-heading > p:last-child {
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .vialvault-page .product-showcase,
@@ -1335,7 +1493,7 @@
     }
 
     .vialvault-page main section:not(.product-hero) {
-      padding: 120px 0;
+      padding: 72px 0;
     }
 
     .vialvault-page .product-problem,
@@ -1368,7 +1526,8 @@
       margin-bottom: 0;
     }
 
-    .vialvault-page .product-capabilities .product-section-heading {
+    .vialvault-page .product-capabilities .product-section-heading,
+    .vialvault-page .product-plans .product-section-heading {
       margin-bottom: 56px;
     }
 
@@ -1380,8 +1539,8 @@
 
     .vialvault-page .capability-card {
       grid-column: span 2;
-      min-height: 260px;
-      padding: 32px 28px;
+      min-height: 0;
+      padding: 28px 24px;
       border: var(--border-width) solid var(--border);
       border-radius: var(--card-radius);
       background: linear-gradient(180deg, rgba(16, 31, 52, 0.86), rgba(11, 24, 41, 0.82));
@@ -1395,7 +1554,7 @@
     .vialvault-page .capability-card > span,
     .vialvault-page .capability-card-content > span {
       display: inline-block;
-      margin-bottom: 56px;
+      margin-bottom: 28px;
       color: var(--accent);
       font-size: 12px;
       font-weight: 750;
@@ -1478,6 +1637,80 @@
       border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
     }
 
+    .vialvault-page .product-plans {
+      border-top: var(--border-width) solid rgba(158, 175, 195, 0.1);
+    }
+
+    .vialvault-page .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .vialvault-page .plan-card {
+      padding: 32px 28px;
+      border: var(--border-width) solid var(--border);
+      border-radius: var(--card-radius);
+      background: linear-gradient(180deg, rgba(16, 31, 52, 0.86), rgba(11, 24, 41, 0.82));
+      box-shadow: var(--shadow-small);
+    }
+
+    .vialvault-page .plan-card--pro {
+      border-color: rgba(105, 177, 255, 0.4);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(105, 177, 255, 0.12), transparent 18rem),
+        linear-gradient(180deg, rgba(16, 31, 52, 0.92), rgba(11, 24, 41, 0.86));
+    }
+
+    .vialvault-page .plan-kicker {
+      margin-bottom: 14px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .vialvault-page .plan-card h3 {
+      margin-bottom: 8px;
+      font-size: 28px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .vialvault-page .plan-list {
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .vialvault-page .plan-list li {
+      position: relative;
+      padding: 13px 0 13px 22px;
+      border-top: var(--border-width) solid rgba(158, 175, 195, 0.14);
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .vialvault-page .plan-list li::before {
+      content: "";
+      position: absolute;
+      top: 21px;
+      left: 2px;
+      width: 7px;
+      height: 7px;
+      border: 2px solid var(--accent);
+      border-radius: 50%;
+    }
+
+    .vialvault-page .plan-note {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
     .vialvault-page .product-closing {
       text-align: center;
     }
@@ -1543,12 +1776,24 @@
       .vialvault-page .product-nav-links {
         order: 3;
         width: 100%;
-        justify-content: space-between;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        row-gap: 2px;
       }
 
       .vialvault-page .product-hero {
-        min-height: 760px;
-        padding: 170px 0 105px;
+        min-height: 0;
+        padding: 156px 0 40px;
+      }
+
+      .vialvault-page .product-hero-layout.has-product-visual .store-badges--hero,
+      .vialvault-page .product-hero-layout.has-product-visual .product-availability {
+        justify-content: center;
+      }
+
+      .vialvault-page .phone-rail {
+        grid-template-columns: repeat(2, minmax(0, 220px));
+        justify-content: center;
       }
 
       .vialvault-page .product-hero-layout.has-product-visual,
@@ -1575,7 +1820,7 @@
       }
 
       .vialvault-page main section:not(.product-hero) {
-        padding: 80px 0;
+        padding: 56px 0;
       }
 
       .vialvault-page .product-split,
@@ -1586,6 +1831,10 @@
 
       .vialvault-page .capability-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .vialvault-page .plan-grid {
+        grid-template-columns: 1fr;
       }
 
       .vialvault-page .capability-card,
@@ -1609,6 +1858,24 @@
     }
 
     @media (max-width: 520px) {
+      .vialvault-page .product-hero {
+        padding-top: 196px;
+      }
+
+      .vialvault-page .phone-rail {
+        display: flex;
+        grid-template-columns: none;
+        gap: 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 8px;
+      }
+
+      .vialvault-page .phone-rail > li {
+        flex: 0 0 74%;
+        scroll-snap-align: center;
+      }
+
       .vialvault-page .container {
         width: min(calc(100% - var(--page-gutter-small)), var(--max-width));
       }
@@ -1631,7 +1898,8 @@
         width: 100%;
       }
 
-      .vialvault-page .capability-grid {
+      .vialvault-page .capability-grid,
+      .vialvault-page .plan-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1685,18 +1953,18 @@
       grid-column: span 2;
     }
 
-    .vialvault-calculator-page .product-app-icon {
+    .vialvault-page .product-app-icon {
       display: flex;
       justify-content: center;
       margin: 0 0 28px;
     }
 
-    .vialvault-calculator-page .product-app-icon picture,
-    .vialvault-calculator-page .product-app-icon img {
+    .vialvault-page .product-app-icon picture,
+    .vialvault-page .product-app-icon img {
       display: block;
     }
 
-    .vialvault-calculator-page .product-app-icon img {
+    .vialvault-page .product-app-icon img {
       width: 112px;
       height: 112px;
       border-radius: 24px;
@@ -1705,24 +1973,10 @@
         0 18px 48px rgba(0, 5, 14, 0.45);
     }
 
-    .vialvault-calculator-page .product-screenshots {
-      border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
-    }
-
-    .vialvault-calculator-page .product-screenshots-heading {
-      margin: 0 auto 48px;
-      text-align: center;
-    }
-
-    .vialvault-calculator-page .product-screenshots-heading > p:last-child {
-      max-width: 640px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
     .vialvault-calculator-page .screenshot-gallery {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 360px));
+      justify-content: center;
       gap: 24px;
       margin: 0;
       padding: 0;
@@ -1732,6 +1986,11 @@
     .vialvault-calculator-page .screenshot-card {
       margin: 0;
       height: 100%;
+    }
+
+    .vialvault-calculator-page .screenshot-card .phone-frame,
+    .vialvault-page .screenshot-card .phone-frame {
+      width: 100%;
     }
 
     .vialvault-calculator-page .screenshot-card .asset-frame__media {
@@ -1750,7 +2009,7 @@
       text-align: center;
     }
 
-    .vialvault-calculator-page .product-availability {
+    .vialvault-page .product-availability {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
@@ -1758,7 +2017,7 @@
       margin: 28px 0 0;
     }
 
-    .vialvault-calculator-page .product-availability span {
+    .vialvault-page .product-availability span {
       display: inline-flex;
       align-items: center;
       gap: 8px;
@@ -1773,7 +2032,7 @@
       text-transform: uppercase;
     }
 
-    .vialvault-calculator-page .product-availability span::before {
+    .vialvault-page .product-availability span::before {
       content: "";
       width: 7px;
       height: 7px;
@@ -1782,13 +2041,13 @@
       box-shadow: 0 0 12px rgba(105, 177, 255, 0.6);
     }
 
-    .vialvault-calculator-page .product-download {
+    .vialvault-page .product-download {
       border-top: var(--border-width) solid rgba(158, 175, 195, 0.1);
       border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
       background: rgba(13, 26, 44, 0.48);
     }
 
-    .vialvault-calculator-page .product-download-panel {
+    .vialvault-page .product-download-panel {
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
       align-items: center;
@@ -1802,7 +2061,7 @@
       box-shadow: var(--shadow-large);
     }
 
-    .vialvault-calculator-page .product-download-copy {
+    .vialvault-page .product-download-copy {
       margin: 0;
       max-width: 520px;
       color: var(--muted);
@@ -1810,19 +2069,19 @@
       line-height: 1.7;
     }
 
-    .vialvault-calculator-page .product-download-panel .store-badges {
+    .vialvault-page .product-download-panel .store-badges {
       justify-content: flex-end;
     }
 
-    .vialvault-calculator-page .product-closing-panel .store-badges {
+    .vialvault-page .product-closing-panel .store-badges {
       margin-bottom: 8px;
     }
 
-    .vialvault-calculator-page .product-related {
+    .vialvault-page .product-related {
       border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
     }
 
-    .vialvault-calculator-page .product-disclaimer {
+    .vialvault-page .product-disclaimer {
       border-top: var(--border-width) solid rgba(158, 175, 195, 0.1);
       border-bottom: var(--border-width) solid rgba(158, 175, 195, 0.1);
       background: rgba(13, 26, 44, 0.48);
@@ -1851,14 +2110,14 @@
         gap: 28px;
       }
 
-      .vialvault-calculator-page .product-download-panel {
+      .vialvault-page .product-download-panel {
         grid-template-columns: 1fr;
         gap: 32px;
         padding: 42px 34px;
         border-radius: 24px;
       }
 
-      .vialvault-calculator-page .product-download-panel .store-badges {
+      .vialvault-page .product-download-panel .store-badges {
         justify-content: flex-start;
       }
     }
@@ -1868,19 +2127,19 @@
         font-size: clamp(42px, 12vw, 64px);
       }
 
-      .vialvault-calculator-page .product-app-icon img {
+      .vialvault-page .product-app-icon img {
         width: 96px;
         height: 96px;
         border-radius: 22px;
       }
 
-      .vialvault-calculator-page .product-download-panel {
+      .vialvault-page .product-download-panel {
         padding: 32px 22px;
       }
 
       .store-badges,
       .store-badges--hero,
-      .vialvault-calculator-page .product-download-panel .store-badges {
+      .vialvault-page .product-download-panel .store-badges {
         justify-content: center;
       }
 

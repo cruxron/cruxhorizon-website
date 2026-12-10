@@ -1,7 +1,20 @@
 # VialVault product visuals
 
-This directory is reserved for real VialVault product screenshots. Do not add
+This directory is reserved for real VialVault product visuals. Do not add
 mock interfaces or placeholder images.
+
+## Active website assets
+
+| File | Source | Use |
+| --- | --- | --- |
+| `app-icon.png` / `app-icon.webp` | Google Play 512×512 store icon | Hero icon, Open Graph |
+| `screenshot-dashboard.png` / `.webp` | App Store `01_home_dashboard.png`, resized to 720 px wide | Homepage and product hero |
+| `screenshot-inventory.png` / `.webp` | App Store `02_inventory_active_reserve.png` | Product gallery |
+| `screenshot-schedule.png` / `.webp` | App Store `03_schedule_reminders.png` | Product gallery |
+| `screenshot-calculator.png` / `.webp` | App Store `04_dose_calculator.png` | Product gallery |
+| `screenshot-pro.png` / `.webp` | App Store `05_vialvault_pro_paywall.png` | Product gallery |
+
+These are the public store screens released with the app. They use sample records. Do not replace them with unreleased builds or with screenshots that contain a real customer’s data.
 
 ## Intended assets
 

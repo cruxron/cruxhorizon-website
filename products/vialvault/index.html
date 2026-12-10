@@ -3,31 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="VialVault is a privacy-focused inventory and scheduling platform from Crux Horizon, currently in development and separate from the released VialVault Calculator.">
+  <meta name="description" content="VialVault is Crux Horizon’s flagship app for vial inventory, schedules, and records. Free on iOS and Android, with optional monthly and annual Pro.">
   <link rel="canonical" href="https://cruxhorizon.com/products/vialvault/">
   <link rel="icon" href="/assets/images/brand/favicon.svg" type="image/svg+xml">
   <!-- Enable when the real file exists:
   <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
   -->
 
-  <meta property="og:title" content="VialVault — Inventory and scheduling platform">
-  <meta property="og:description" content="A privacy-focused platform designed to help organise inventory, schedules, and records with clarity.">
+  <meta property="og:title" content="VialVault — Available on iOS and Android">
+  <meta property="og:description" content="Crux Horizon’s flagship app for private vial inventory, schedules, and records. Free to download, with optional monthly and annual Pro.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cruxhorizon.com/products/vialvault/">
-  <!-- Enable when the real social preview exists:
-  <meta property="og:image" content="https://cruxhorizon.com/assets/images/brand/social-preview.png">
-  -->
+  <meta property="og:image" content="https://cruxhorizon.com/assets/images/products/vialvault/app-icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
   <meta property="og:site_name" content="Crux Horizon">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="VialVault — Inventory and scheduling platform">
-  <meta name="twitter:description" content="A privacy-focused platform designed to help organise inventory, schedules, and records with clarity.">
-  <!-- Enable with social-preview.png and change twitter:card to summary_large_image:
-  <meta name="twitter:image" content="https://cruxhorizon.com/assets/images/brand/social-preview.png">
-  -->
+  <meta name="twitter:title" content="VialVault — Available on iOS and Android">
+  <meta name="twitter:description" content="Crux Horizon’s flagship app for private vial inventory, schedules, and records. Free to download, with optional monthly and annual Pro.">
+  <meta name="twitter:image" content="https://cruxhorizon.com/assets/images/products/vialvault/app-icon.png">
 
-  <title>VialVault — Inventory and Scheduling Platform | Crux Horizon</title>
+  <title>VialVault — Available on iOS and Android | Crux Horizon</title>
   <link rel="stylesheet" href="../../assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VialVault",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "HealthApplication",
+    "url": "https://cruxhorizon.com/products/vialvault/",
+    "image": "https://cruxhorizon.com/assets/images/products/vialvault/app-icon.png",
+    "description": "Private on-device vial inventory, scheduling, dose records, and calculation tools. Free to download, with optional monthly and annual Pro. It does not provide medical advice.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "AUD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CRUX HORIZON PTY LTD",
+      "url": "https://cruxhorizon.com/"
+    }
+  }
+  </script>
 </head>
 
 <body class="vialvault-page">
@@ -39,8 +59,9 @@
         <img class="brand-logo" src="../../assets/images/brand/logo-on-dark.svg" alt="Crux Horizon">
       </a>
       <div class="product-nav-links">
+        <a href="#download">Download</a>
         <a href="#capabilities">Capabilities</a>
-        <a href="#privacy">Privacy</a>
+        <a href="#plans">Free &amp; Pro</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
     </nav>
@@ -48,25 +69,117 @@
 
   <main id="main-content">
     <section class="product-hero" aria-labelledby="product-title">
-      <div class="product-hero-layout container">
+      <div class="product-hero-layout has-product-visual container">
         <div class="product-hero-content">
-          <p class="product-eyebrow">A Crux Horizon product</p>
+          <p class="product-eyebrow">Flagship application</p>
+          <div class="product-app-icon">
+            <picture>
+              <source srcset="../../assets/images/products/vialvault/app-icon.webp" type="image/webp">
+              <img
+                src="../../assets/images/products/vialvault/app-icon.png"
+                width="512"
+                height="512"
+                alt="Official VialVault app icon with a metallic V and a glass vial"
+                fetchpriority="high"
+                decoding="async">
+            </picture>
+          </div>
           <h1 id="product-title">Vial<span>Vault</span></h1>
           <p class="product-positioning">
-            VialVault is a privacy-focused inventory and scheduling platform designed to help users organise complex tracking workflows.
+            A private workspace for vial inventory, schedules, and personal records.
           </p>
           <p class="product-intro">
-            It brings inventory, schedules, and record history into one structured experience so personal tracking can remain clear and manageable. VialVault is separate from VialVault Calculator and is not yet available for download.
+            VialVault keeps inventory, schedules, dose records, and calculation tools together on your device. The app is free to download. Optional VialVault Pro is a monthly or annual subscription for higher limits and extra planning tools.
           </p>
-          <p class="product-status">In development</p>
+          <p class="product-availability" aria-label="Platform availability">
+            <span>iOS — Available</span>
+            <span>Android — Available</span>
+          </p>
+          <div class="store-badges store-badges--hero" aria-label="Download VialVault">
+            <a class="store-badge" href="https://apps.apple.com/app/id6799849683" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/images/brand/badges/app-store-badge.svg" width="120" height="40" alt="Download on the App Store">
+            </a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.cruxhorizon.vialvault" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/images/brand/badges/google-play-badge.svg" width="135" height="40" alt="Get it on Google Play">
+            </a>
+          </div>
           <div class="product-actions">
-            <a class="product-button" href="#capabilities">Explore capabilities</a>
-            <a class="product-button product-button-secondary" href="../vialvault-calculator/">Get VialVault Calculator</a>
+            <a class="product-button" href="#plans">Free and Pro</a>
+            <a class="product-button product-button-secondary" href="#capabilities">Explore capabilities</a>
           </div>
         </div>
-        <figure class="product-showcase asset-frame asset-frame--device" data-visual-slot="hero" data-asset-state="empty" aria-hidden="true" hidden>
-          <!-- Future image: use specific alt text describing the visible VialVault workflow. -->
+        <figure class="hero-phone">
+          <div class="phone-frame">
+            <picture>
+              <source srcset="../../assets/images/products/vialvault/screenshot-dashboard.webp" type="image/webp">
+              <img
+                src="../../assets/images/products/vialvault/screenshot-dashboard.png"
+                width="720"
+                height="1565"
+                alt="VialVault dashboard with sample records, including the next scheduled entry and today’s schedule"
+                fetchpriority="high"
+                decoding="async">
+            </picture>
+          </div>
+          <figcaption class="phone-caption">Dashboard. Sample records from the released app.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="product-screenshots" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="container">
+        <div class="product-section-heading product-screenshots-heading">
+          <p class="product-eyebrow">Released app</p>
+          <h2 id="screenshots-title">Inventory, schedules, calculations, and Pro.</h2>
+          <p>These are the public App Store screens, using sample records. Free includes inventory, schedules, logging, and calculators within the free limits. Pro adds higher limits, reminder stacks, plans, and vial labels with QR codes.</p>
+        </div>
+        <ul class="phone-rail" tabindex="0" aria-label="VialVault application screens">
+          <li>
+            <figure class="screenshot-card">
+              <div class="phone-frame">
+                <picture>
+                  <source srcset="../../assets/images/products/vialvault/screenshot-inventory.webp" type="image/webp">
+                  <img src="../../assets/images/products/vialvault/screenshot-inventory.png" width="720" height="1565" alt="VialVault inventory screen showing sample active vials and remaining quantities" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption class="phone-caption">Inventory. Included free, up to two active vials.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="screenshot-card">
+              <div class="phone-frame">
+                <picture>
+                  <source srcset="../../assets/images/products/vialvault/screenshot-schedule.webp" type="image/webp">
+                  <img src="../../assets/images/products/vialvault/screenshot-schedule.png" width="720" height="1565" alt="VialVault schedule screen in day view, with reminder stacks marked Pro" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption class="phone-caption">Schedule. Stacks are part of Pro.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="screenshot-card">
+              <div class="phone-frame">
+                <picture>
+                  <source srcset="../../assets/images/products/vialvault/screenshot-calculator.webp" type="image/webp">
+                  <img src="../../assets/images/products/vialvault/screenshot-calculator.png" width="720" height="1565" alt="VialVault dose calculator showing concentration and draw volume from entered sample values, marked as mathematical reference only" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption class="phone-caption">Calculator. Included free. Results use values you enter.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="screenshot-card">
+              <div class="phone-frame">
+                <picture>
+                  <source srcset="../../assets/images/products/vialvault/screenshot-pro.webp" type="image/webp">
+                  <img src="../../assets/images/products/vialvault/screenshot-pro.png" width="720" height="1565" alt="VialVault Pro screen comparing free access with optional annual and monthly subscriptions, including vial labels and QR codes" loading="lazy" decoding="async">
+                </picture>
+              </div>
+              <figcaption class="phone-caption">Pro. Monthly or annual. Includes labels and QR codes.</figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p class="storefront-note">Prices, currency, and introductory-offer eligibility shown in these screenshots may vary by storefront.</p>
       </div>
     </section>
 
@@ -81,7 +194,7 @@
             Personal tracking can become difficult when inventory details, schedules, and records are spread across disconnected tools or formats.
           </p>
           <p>
-            VialVault is being designed to provide a more organised workflow for maintaining information and understanding what has been recorded over time.
+            VialVault keeps those records in one organised workflow on your device, so you can see what you have on hand and what you have already recorded.
           </p>
         </div>
       </div>
@@ -99,7 +212,7 @@
             <div class="capability-card-content">
               <span>01</span>
               <h3>Inventory organisation</h3>
-              <p>Structure and maintain inventory information in one organised place.</p>
+              <p>Organise active and reserve vials, quantities, and the details you choose to keep with each vial.</p>
             </div>
             <figure class="capability-visual asset-frame" data-visual-slot="inventory" data-asset-state="empty" aria-hidden="true" hidden>
               <!-- Future image: describe the visible inventory organisation interface. -->
@@ -109,7 +222,7 @@
             <div class="capability-card-content">
               <span>02</span>
               <h3>Scheduling and reminders</h3>
-              <p>Create schedules and reminders that support a consistent tracking workflow.</p>
+              <p>Create personal schedules and optional reminders that stay on your device.</p>
             </div>
             <figure class="capability-visual asset-frame" data-visual-slot="scheduling" data-asset-state="empty" aria-hidden="true" hidden>
               <!-- Future image: describe the visible scheduling or reminders interface. -->
@@ -118,8 +231,8 @@
           <article class="capability-card capability-card--visual-ready">
             <div class="capability-card-content">
               <span>03</span>
-              <h3>Record history</h3>
-              <p>Review recorded activity through a clear chronological history.</p>
+              <h3>Dose records</h3>
+              <p>Record completed entries and review them alongside your inventory.</p>
             </div>
             <figure class="capability-visual asset-frame" data-visual-slot="record-history" data-asset-state="empty" aria-hidden="true" hidden>
               <!-- Future image: describe the visible record history or logging interface. -->
@@ -127,14 +240,73 @@
           </article>
           <article class="capability-card">
             <span>04</span>
-            <h3>Compound library and search</h3>
-            <p>Organise reference entries and find relevant information more efficiently.</p>
+            <h3>Calculation tools</h3>
+            <p>Run concentration, draw-volume, and U-100 syringe calculations from values you enter.</p>
           </article>
           <article class="capability-card">
             <span>05</span>
             <h3>Local privacy-focused storage</h3>
-            <p>Keep primary application data stored locally on the user's device.</p>
+            <p>Inventory, schedules, and records stay on your device. VialVault does not require an account or cloud sync.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-plans" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="product-section-heading">
+          <p class="product-eyebrow">Free and Pro</p>
+          <h2 id="plans-title">Start free. Add Pro only if you need it.</h2>
+          <p>VialVault is free to download and use. VialVault Pro is optional, and is offered as a monthly or annual subscription through the App Store and Google Play.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card">
+            <p class="plan-kicker">Included free</p>
+            <h3>VialVault</h3>
+            <ul class="plan-list">
+              <li>Unlimited reserve inventory</li>
+              <li>Up to two active vials</li>
+              <li>Up to two enabled schedules</li>
+              <li>Manual dose logging and activity history</li>
+              <li>Reconstitution and dose calculators</li>
+              <li>Local backup export and restore</li>
+            </ul>
+          </article>
+          <article class="plan-card plan-card--pro">
+            <p class="plan-kicker">Optional subscription</p>
+            <h3>VialVault Pro</h3>
+            <ul class="plan-list">
+              <li>Unlimited active vials</li>
+              <li>Unlimited enabled schedules</li>
+              <li>Reminder stacks and grouped logging</li>
+              <li>Plans, titration, and multi-time scheduling</li>
+              <li>Vial labels and QR codes</li>
+              <li>Monthly or annual billing through Apple or Google</li>
+            </ul>
+            <p class="plan-note">
+              The store shows the current price, currency, and renewal terms before you subscribe. Apple and Google use different cancellation steps. Refunds, and how the app updates purchase status, are described in the <a href="privacy.html#purchases">VialVault Privacy Policy</a>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-download" id="download" aria-labelledby="download-title">
+      <div class="product-download-panel container">
+        <div>
+          <p class="product-status product-status--live">Available now</p>
+          <h2 id="download-title">Download VialVault.</h2>
+          <p class="product-download-copy">
+            Officially available on the Apple App Store and Google Play. Choose your platform below.
+          </p>
+        </div>
+        <div class="store-badges store-badges--panel" aria-label="Download VialVault">
+          <a class="store-badge" href="https://apps.apple.com/app/id6799849683" target="_blank" rel="noopener noreferrer">
+            <img src="../../assets/images/brand/badges/app-store-badge.svg" width="120" height="40" alt="Download on the App Store">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.cruxhorizon.vialvault" target="_blank" rel="noopener noreferrer">
+            <img src="../../assets/images/brand/badges/google-play-badge.svg" width="135" height="40" alt="Get it on Google Play">
+          </a>
         </div>
       </div>
     </section>
@@ -147,40 +319,43 @@
         </div>
         <div class="product-prose">
           <p>
-            VialVault stores primary application data locally on your device. Information leaves the device only when you choose actions such as exporting a backup, sharing a label, or sending feedback.
+            Inventory, schedules, and records stay on your device unless you export a backup, share a label, or send feedback. Purchases are completed with Apple or Google and do not upload that inventory to Crux Horizon.
           </p>
           <a class="product-text-link" href="privacy.html">Read the VialVault Privacy Policy</a>
         </div>
       </div>
     </section>
 
-    <section class="product-beta" aria-labelledby="beta-title">
+    <section class="product-related" aria-labelledby="related-title">
       <div class="product-split container">
         <div class="product-section-heading">
-          <p class="product-status">In development</p>
-          <h2 id="beta-title">A broader application, still being built.</h2>
+          <p class="product-eyebrow">Related product</p>
+          <h2 id="related-title">Need calculations only?</h2>
         </div>
         <div class="product-prose">
           <p>
-            VialVault is currently in development and is not available for download. It is a separate product from VialVault Calculator, which is already released on the App Store and Google Play.
+            VialVault Calculator is a separate, focused utility for reconstitution, concentration, draw volume, and U-100 syringe calculations. It does not include inventory, schedules, or dose records.
           </p>
           <p>
-            Planned focus areas include personal vial inventory management, scheduling and reminders, inventory tracking, dose logging, and integrated calculation tools.
+            It is available now on the App Store and Google Play.
           </p>
-          <a class="product-text-link" href="../vialvault-calculator/">Download VialVault Calculator</a>
+          <a class="product-text-link" href="../vialvault-calculator/">Explore VialVault Calculator</a>
         </div>
       </div>
     </section>
 
-    <section class="product-future" aria-labelledby="future-title">
+    <section class="product-disclaimer" aria-labelledby="disclaimer-title">
       <div class="product-split container">
         <div class="product-section-heading">
-          <p class="product-eyebrow">Future direction</p>
-          <h2 id="future-title">Continued refinement, guided by real workflows.</h2>
+          <p class="product-eyebrow">Important</p>
+          <h2 id="disclaimer-title">For organisation and calculation only.</h2>
         </div>
         <div class="product-prose">
           <p>
-            Future development will focus on improving workflow clarity, refining the product experience, and learning from practical user feedback.
+            VialVault is an inventory, calculation, and recordkeeping tool. It does not provide medical advice, treatment recommendations, or dosing recommendations.
+          </p>
+          <p>
+            Calculations and schedules use information you enter. Always verify results independently and consult an appropriately qualified healthcare professional before making medical decisions.
           </p>
         </div>
       </div>
@@ -189,9 +364,16 @@
     <section class="product-closing" aria-labelledby="closing-title">
       <div class="product-closing-panel container">
         <p class="product-eyebrow">VialVault</p>
-        <h2 id="closing-title">A clearer foundation for personal tracking.</h2>
+        <h2 id="closing-title">Available now on iOS and Android.</h2>
+        <div class="store-badges store-badges--hero" aria-label="Download VialVault">
+          <a class="store-badge" href="https://apps.apple.com/app/id6799849683" target="_blank" rel="noopener noreferrer">
+            <img src="../../assets/images/brand/badges/app-store-badge.svg" width="120" height="40" alt="Download on the App Store">
+          </a>
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.cruxhorizon.vialvault" target="_blank" rel="noopener noreferrer">
+            <img src="../../assets/images/brand/badges/google-play-badge.svg" width="135" height="40" alt="Get it on Google Play">
+          </a>
+        </div>
         <div class="product-actions">
-          <a class="product-button" href="#capabilities">Explore VialVault</a>
           <a class="product-button product-button-secondary" href="../../">Return to Crux Horizon</a>
         </div>
       </div>
@@ -202,6 +384,7 @@
     <div class="product-footer-inner container">
       <p>&copy; 2026 CRUX HORIZON PTY LTD. All rights reserved.</p>
       <nav aria-label="Footer navigation">
+        <a href="../vialvault-calculator/">VialVault Calculator</a>
         <a href="../../websites/">Websites</a>
         <a href="../../business/">Custom software</a>
         <a href="privacy.html">Privacy Policy</a>

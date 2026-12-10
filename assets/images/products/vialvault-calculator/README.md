@@ -9,7 +9,7 @@ interfaces or fabricated screenshots.
 | File | Source | Use |
 | --- | --- | --- |
 | `app-icon.png` / `app-icon.webp` | iOS `AppIcon` 1024×1024, resized to 512 | Hero icon, Open Graph |
-| `screenshot-inputs.png` / `.webp` | `VialVault_AppStore_1.png` | Gallery — input workflow |
+| `screenshot-inputs.png` / `.webp` | `VialVault_AppStore_1.png` | Held back. The released image contains “Coming soon to the App Store and Google Play.” Do not publish it. Replace it only with a screenshot from a Calculator build that is already public and does not contain that line. |
 | `screenshot-results.png` / `.webp` | `VialVault_AppStore_2.png` | Gallery — draw volume + syringe |
 | `screenshot-concentration.png` / `.webp` | `VialVault_AppStore_4.png` | Gallery — concentration + syringe |
 
