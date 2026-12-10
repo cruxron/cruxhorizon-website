@@ -388,13 +388,13 @@
             Trials and introductory offers. A free trial or other introductory offer appears only when the store reports that the signed-in account is eligible. Price, currency, and eligibility can differ by storefront. Apple’s standard subscription terms say that any unused portion of a free trial, if offered, is forfeited when the user purchases a subscription, where that applies. Google Play applies its own trial terms, including cancelling in Play before the trial ends if the paid period should not start.
           </p>
           <p>
-            Expiry. On iPhone and iPad, the subscription expiry time saved by the app is the expiration time StoreKit provides. On Android, the app uses an expiry time in the Play purchase record when Play includes one. When that time is absent, the app estimates the period end on the device from the subscription’s billing period or, if that period is unavailable, about 31 days for monthly and about 366 days for annual, counted from the transaction time. That Android estimate is not a confirmation from Google’s servers, and it can differ from the date shown in Google Play. Once the saved expiry time has passed, the app treats that subscription as ended the next time it checks the saved record. A one-time Pro purchase does not renew and is not given a subscription expiry.
+            Expiry. On iPhone and iPad, the subscription expiry time saved by the app is the expiration time StoreKit provides. The released iOS build does not invent an end date when StoreKit does not provide one, and it does not treat that subscription as active without an expiry time. On Android, the released build saves an expiry time when the Play purchase record includes one. It does not estimate a monthly or annual end date when Play omits that time. In that case, access follows the latest successful Play ownership result and continues until a later successful result no longer includes the subscription. Where that Android build has saved a still-valid expiry time, and Play has not confirmed current ownership without one, access ends once that saved time has passed. A one-time Pro purchase does not renew and is not given a subscription expiry.
           </p>
           <p>
             Refunds. A refund of an App Store or Google Play charge is requested from Apple or Google, because they processed the payment. If the store revokes the purchase, access can end sooner than the original period once the app receives that update. Nothing in this policy excludes, restricts, or modifies the consumer guarantees under the Australian Consumer Law, or any other right that cannot lawfully be excluded.
           </p>
           <p>
-            Entitlement refresh. Restore Purchases asks Apple or Google which VialVault products the store account on that device already owns, then updates the local record from that response. The app also updates the record when the store delivers a purchase update. The saved record can include the product identifier, a store purchase or transaction identifier, the purchase date, a subscription expiry time, which store the purchase came from, and whether a store verification payload was observed. It does not include the payment card number, and it does not keep the full receipt or purchase token. It is stored with the app’s other local data and includes a basic integrity check against casual editing. That check is not independent proof of payment, and Crux Horizon does not re-verify receipts on a Crux Horizon server. The released iOS and Android builds do not copy a store grace-period or billing-retry flag into this record.
+            Entitlement refresh. Restore Purchases asks Apple or Google which VialVault products the store account on that device already owns, then updates the local record from that response. The app also updates the record when the store delivers a purchase update. The saved record can include the product identifier, a store purchase or transaction identifier, the purchase date, a subscription expiry time, which store the purchase came from, and whether a store verification payload was observed. It does not include the payment card number, and it does not keep the full receipt or the full store verification payload. On the released Android build, when Google Play does not provide an order ID, the local entitlement record may keep the Play purchase token as its purchase identifier. The released iOS build keeps the store transaction identifier in that field and does not keep a Play purchase token. The record is stored with the app’s other local data and includes a basic integrity check against casual editing. That check is not independent proof of payment, and Crux Horizon does not re-verify receipts on a Crux Horizon server. The released iOS and Android builds do not copy a store grace-period or billing-retry flag into this record.
           </p>
           <p>
             Until a newer store update arrives, the app can keep using the last saved record, including while the device is offline. A cancellation, refund, revocation, or changed expiry that the store has not yet delivered does not change that saved record until the next purchase update or a restore.
@@ -453,30 +453,47 @@
             You can review, edit, or discard the draft before anything is sent. VialVault does not automatically send feedback.
           </p>
           <p>
-            The generated draft may include the feedback category or type you selected, a workflow area, task-completion status, and app version, build, and platform information. It does not automatically include your inventory contents, schedules, or dose history. If you send the email, Crux Horizon receives the sender email address and the message contents you choose to provide, and your email provider may also process the message under its own policy.
+            The generated draft may include the feedback category or type you selected, a workflow area, task-completion status, and app version, build, and platform information. It does not automatically include your inventory contents, schedules, or dose history. If you send the email, Crux Horizon receives the sender email address and the message contents you choose to provide.
           </p>
           <p>
-            Support correspondence may be retained as reasonably necessary to respond to your enquiry and maintain support records. Please avoid including sensitive information that is not needed to address your request.
+            If you send that voluntary feedback, Crux Horizon may use it to diagnose a bug and to improve how VialVault functions. That use happens only because you chose to send the email. It is separate from automatic analytics or tracking. VialVault does not include an analytics SDK that automatically transmits inventory or schedule usage, and it does not use support email for advertising or cross-app tracking.
+          </p>
+          <p>
+            VialVault opens the draft in your own email app. Your email provider transmits the message and controls whether that transmission is encrypted. Crux Horizon does not operate the email provider’s network and does not control its security. The provider may also handle the message under its own policy.
+          </p>
+          <p>
+            Support correspondence may be retained as reasonably necessary to respond to your enquiry and maintain support records. Please avoid including sensitive information that is not needed to address your request. To ask for deletion of support correspondence Crux Horizon holds, use the request described under Data Retention and Deletion.
           </p>
         </section>
 
         <section class="policy-section" aria-labelledby="analytics-advertising">
           <h2 id="analytics-advertising">Analytics, Advertising and Tracking</h2>
           <p>
-            The current VialVault application does not include advertising SDKs, does not include analytics SDKs that automatically transmit inventory or schedule usage data to Crux Horizon, and does not use cross-app advertising tracking. If these practices change, this policy will be updated.
+            The current VialVault application does not include advertising SDKs, does not include analytics SDKs that automatically transmit inventory or schedule usage data to Crux Horizon, and does not use cross-app advertising tracking. Voluntary support email, described under Feedback and Support Email, is a message you choose to send so Crux Horizon can diagnose a bug or improve the app. It is not automatic collection of how you use the inventory or schedule. If these practices change, this policy will be updated.
           </p>
         </section>
 
         <section class="policy-section" aria-labelledby="retention-deletion">
           <h2 id="retention-deletion">Data Retention and Deletion</h2>
           <p>
-            You can modify or delete records within VialVault. Reset App Data clears the local inventory, schedules, history, settings, and custom label templates that the reset action is built to remove. It does not cancel an App Store or Google Play subscription or one-time purchase, and it does not remove the local entitlement record used to remember that purchase. Store purchases stay with the Apple ID or Google account and can be restored in the app. Reset also does not remove backups, shared PDFs, or emails already stored or sent elsewhere.
+            You can modify or delete records within VialVault. Reset App Data removes the local inventory, including preparation details stored on those vials, together with schedules, plans, courses, dose and activity history, and the saved injection-site rotation, which returns to the app default. It resets reminder preferences to the app defaults, clears the record that the in-app medical notice was acknowledged, removes custom label templates and their artwork, and clears the local reminders that belonged to the deleted schedules.
+          </p>
+          <p>
+            Reset App Data leaves the optional preferred name and the appearance setting in place. It does not cancel an App Store or Google Play subscription or one-time purchase, and it does not remove the local entitlement record used to remember that purchase. On Android, that record can include a Play purchase token kept as the purchase identifier when Play did not provide an order ID. Store purchases stay with the Apple ID or Google account and can be restored in the app. Reset also does not remove backups, shared PDFs, or emails already stored or sent elsewhere. It does not erase a private list of reminder identifiers the app keeps so the same reminder is not logged twice. That list is not your dose history.
           </p>
           <p>
             Because VialVault does not currently operate a VialVault cloud inventory account, there is no VialVault cloud inventory account to delete. Removing the app from a device typically removes the app’s local storage on that device, subject to how your operating system manages application data.
           </p>
           <p>
-            For questions about support correspondence you sent directly to Crux Horizon, contact us using the address below.
+            Support correspondence that you send to Crux Horizon is the customer data Crux Horizon holds for VialVault. To request deletion of that correspondence, email
+            <a class="contact-link" href="mailto:support@cruxhorizon.com">support@cruxhorizon.com</a>
+            and state that you are requesting deletion. Include the email address you used and, if you can, the approximate date of the message, so the correspondence can be found. This request does not cancel an App Store or Google Play subscription or one-time purchase, and it does not delete records that remain only on your device.
+          </p>
+          <p>
+            Crux Horizon may need to confirm that the request comes from the person who sent the correspondence. A request sent from the same email address is usually enough. Where that is not enough to identify the messages, Crux Horizon may ask for further information that is reasonable in the circumstances before deleting them.
+          </p>
+          <p>
+            After a verified request, Crux Horizon deletes the support correspondence it holds for that request. Crux Horizon may keep correspondence, or a limited record that the request was received and actioned, where that is reasonably necessary to finish a response already underway, to comply with a legal duty, or to establish, exercise, or defend a legal claim. Nothing in this deletion process excludes, restricts, or modifies the consumer guarantees under the Australian Consumer Law, or any other right that cannot lawfully be excluded.
           </p>
         </section>
 
@@ -501,7 +518,7 @@
         <section class="policy-section" aria-labelledby="contact">
           <h2 id="contact">Contact</h2>
           <p>
-            For privacy questions or support enquiries relating to VialVault, contact:
+            For a deletion request, a privacy question, or a support enquiry relating to VialVault, contact:
           </p>
           <p>
             CRUX HORIZON PTY LTD<br>
