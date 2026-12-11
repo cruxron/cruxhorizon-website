@@ -1,0 +1,259 @@
+{
+  "standard": "crux-machine-privacy-framework",
+  "verified": "2026-12-11",
+  "purpose": "Configuration standard for Crux Machine games. A game that stays inside this framework uses the master privacy policy and the shared app-ads.txt file. It does not get a separate privacy policy. Revise the master policy only when legislation, a third-party service, or an actual data practice materially changes.",
+  "entity": "CRUX HORIZON PTY LTD",
+  "brand": "Crux Horizon",
+  "series": "Crux Machine",
+  "privacy_policy_url": "https://cruxhorizon.com/games/privacy",
+  "legacy_privacy_urls": [
+    "https://cruxhorizon.com/products/machine-3876/privacy",
+    "https://cruxhorizon.com/products/machine-3876/privacy.html"
+  ],
+  "support_url": "https://cruxhorizon.com/support",
+  "support_email": "support@cruxhorizon.com",
+  "developer_website_for_store_listings": "https://cruxhorizon.com",
+  "app_ads_txt_url": "https://cruxhorizon.com/app-ads.txt",
+  "excluded_products": [
+    "VialVault",
+    "VialVault Calculator"
+  ],
+  "advertising": {
+    "network": "Google AdMob",
+    "sdk": "Google Mobile Ads SDK",
+    "consent_sdk": "Google User Messaging Platform (UMP)",
+    "publisher_id": "pub-3514817689382345",
+    "publisher_id_source": "Director confirmed pub-3514817689382345 in the AdMob console on 2026-12-11, with iOS app ca-app-pub-3514817689382345~8032439150 and rewarded unit ca-app-pub-3514817689382345/5835941641. The ca-app-pub-3940256099942544 IDs are Google's test IDs and are not the publisher ID.",
+    "app_ads_txt_line": "google.com, pub-3514817689382345, DIRECT, f08c47fec0942fa0",
+    "app_ads_txt_note": "One file at the website root covers every Crux Machine app in this AdMob account. Do not add a second app-ads.txt. f08c47fec0942fa0 is Google's certification authority ID from Google's app-ads.txt snippet, not a second Crux Horizon ID. If the AdMob dashboard snippet ever differs, publish that snippet. Add another line only when a mediation or other ad network is actually integrated, and revise the master policy in the same change.",
+    "mediation_networks_enabled": false,
+    "allowed_formats_under_this_framework": ["rewarded"],
+    "formats_outside_this_framework_until_the_policy_is_revised": ["banner", "interstitial", "rewarded_interstitial", "app_open", "native"]
+  },
+  "framework_rules": {
+    "accounts": "No Crux Horizon player account, username, or password.",
+    "servers": "No Crux Horizon game server. Do not upload scores, preferences, diagnostics, or advertising identifiers to Crux Horizon.",
+    "local_data": "Saves, preferences, and scores that a game keeps stay on the device until the player clears app data or uninstalls, subject to operating-system backups.",
+    "analytics": "No first-party or third-party analytics SDK other than processing performed by the Google Mobile Ads SDK when ads are integrated.",
+    "leaderboards": "No Game Center, Play Games, or other online leaderboard.",
+    "advertising": "When a game shows ads, use Google AdMob in this publisher account, rewarded format only, with no mediation network enabled. Initialize ads only after Google's UMP consent status is NOT_REQUIRED or OBTAINED. Fail closed when status is REQUIRED or UNKNOWN.",
+    "tracking": "On Apple platforms that use the advertising identifier, include NSUserTrackingUsageDescription and let Apple's App Tracking Transparency and Google's UMP messaging handle the prompt. Do not re-prompt ATT from an in-game button. Provide a settings path to the system tracking controls. Show Google's privacy-options form when UMP reports PrivacyOptionsRequirementStatus.REQUIRED, and hide that entry when it does not.",
+    "core_play": "Do not condition the ability to play on granting tracking permission or on accepting personalized ads.",
+    "purchases": "Purchases are optional and only where the game actually offers one. Use a one-off store purchase. Do not receive card or bank details. The store is the authority for ownership, restore, and refund. A local entitlement cache may exist only as an on-device hint.",
+    "children": "General audience. Not directed at children under 13. Not for Apple's Kids Category or Google Play's Designed for Families children's program.",
+    "in_app_privacy_link": "Open https://cruxhorizon.com/games/privacy from inside the game. MACHINE 3876 currently opens the legacy URL, which redirects here.",
+    "new_game": "Register the app in the existing AdMob account only if it shows ads. Give it its own app ID and ad units. Keep this publisher ID and this privacy URL. Do not write a new privacy policy."
+  },
+  "verified_games": {
+    "machine_3876_one_more": {
+      "public_name": "MACHINE 3876: ONE MORE",
+      "bundle_id": "com.cruxhorizon.machine3876",
+      "engine": "Unity 6000.6",
+      "platform": "iPhone",
+      "accounts": false,
+      "online_scores": false,
+      "publisher_analytics": false,
+      "purchases": false,
+      "subscriptions": false,
+      "local_storage": [
+        "Current run, so play can resume on the device",
+        "Top-10 list with score, wave, three-letter initials, and remembered initials",
+        "Settings: sound, music, haptics, reduced motion, high contrast, colour-blind symbols, tutorial seen"
+      ],
+      "ads": {
+        "integrated": true,
+        "formats": ["rewarded"],
+        "placements": ["Game Over Rewarded Continue"],
+        "decline_control": "Play Again",
+        "sdk": "Google Mobile Ads 13.9.0 and User Messaging Platform 3.1.0",
+        "android": "Not implemented. No Android ad request.",
+        "mediation": false,
+        "mediation_call": "GADMobileAds disableMediationInitialization",
+        "preload": "GADRewardedAd loads only after UMP canRequestAds. The player then chooses whether to watch it.",
+        "ios_app_id": "ca-app-pub-3514817689382345~8032439150",
+        "production_rewarded_unit_ios": "ca-app-pub-3514817689382345/5835941641",
+        "location_permission_requested": false,
+        "att_usage_description": "If you allow tracking, Google can use your device identifier to personalize and measure optional ads. You can play and continue without allowing tracking.",
+        "ad_choices": "Settings shows AD CHOICES only when UMP PrivacyOptionsRequirementStatus is Required. Closing the form discards a loaded ad.",
+        "tracking_permission": "Settings shows TRACKING PERMISSION only while ATT status is NotDetermined and an ad request is allowed. The button calls requestTrackingAuthorization. It is hidden after a choice."
+      },
+      "source_checked": "Unity project OneMoreUnity, core commerce bridge and cabinet, 2026-12-11. The prepared release note at Release/iOS/v1/Website/games-privacy.html matches this behavior: local top 10, no purchases, optional rewarded AdMob continue, UMP, preload after consent, Settings Ad Choices, separate Apple tracking permission."
+    },
+    "machine_3877_neon_reactor": {
+      "public_name": "MACHINE 3877: NEON REACTOR",
+      "bundle_id": "com.cruxhorizon.neonreactor",
+      "engine": "Unity",
+      "project_path_note": "Unity project NeonReactor. This is the build that displays the name NEON REACTOR.",
+      "accounts": false,
+      "ads": false,
+      "ump": false,
+      "att_prompt": false,
+      "purchases": false,
+      "online_scores": false,
+      "network_sdk_in_runtime_scripts": false,
+      "local_storage": [
+        "Audio preferences in PlayerPrefs: music volume, effects volume, music mute, effects mute",
+        "Session score held in memory",
+        "On-device diagnostic log at Application.persistentDataPath/neonreactor_touch_log.txt"
+      ]
+    },
+    "machine_3877_the_neon_machine_separate_build": {
+      "public_name": "MACHINE 3877: The Neon Machine",
+      "same_product_as_neon_reactor": false,
+      "bundle_id": "com.cruxhorizon.machine3877",
+      "engine": "Godot 4.7",
+      "status": "In-progress pinball prototype. Not named NEON REACTOR in its project.",
+      "accounts": false,
+      "ads": false,
+      "note": "Export comments mention AdMob and StoreKit. The game scripts do not integrate either. StoreKit plugin is disabled. No persisted score file and no network client. Covered as a local-only Crux Machine game by the master policy. Before release, confirm the public title. Add that title to the covered-games paragraph if the store listing should show the name. Do not write a separate privacy policy. Adding AdMob, another SDK, accounts, or online scores is a material change and requires a master-policy revision first unless the addition is the standard rewarded AdMob stack already described.",
+      "purchases": false,
+      "local_storage": ["Session score in memory only"]
+    }
+  },
+  "store_disclosures": {
+    "recheck_before_submission": "Google's disclosure pages are written for the latest SDK. ONE MORE pins Google Mobile Ads 13.9.0 and User Messaging Platform 3.1.0 on iOS. The iOS disclosure page reviewed on 2026-12-11 describes a later SDK version. ONE MORE has no Android advertising build. Re-read Google's iOS disclosure and the archived Apple privacy report for the binary you submit. Update these answers if the categories differ. That store-form update revises this file. Revise the public policy only if what players are told would be materially wrong.",
+    "sources_reviewed_2026_12_11": [
+      "https://developers.google.com/admob/ios/privacy/data-disclosure",
+      "https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure",
+      "https://developers.google.com/admob/android/next-gen/app-ads"
+    ],
+    "game_with_standard_rewarded_admob": {
+      "use_for": "A Crux Machine game with the standard rewarded AdMob integration, including MACHINE 3876: ONE MORE.",
+      "app_store_privacy_url": "https://cruxhorizon.com/games/privacy",
+      "app_store_marketing_url_domain": "https://cruxhorizon.com",
+      "uses_idfa": "Yes. The Google Mobile Ads SDK can use the advertising identifier, and ONE MORE includes an App Tracking Transparency usage description.",
+      "kids_category": "No",
+      "contains_ads": "Yes",
+      "data_not_collected_by_crux_horizon_servers": "The current run, scores, initials, and settings stay on the device. Do not declare them as collected. Apple treats data that never leaves the device as not collected. ONE MORE has no purchase and no payment data.",
+      "do_not_declare": [
+        "Precise Location",
+        "Payment Info",
+        "Contacts, photos, health, or user content",
+        "A Crux Horizon user ID",
+        "Payment Info or purchase history. ONE MORE does not offer a purchase or subscription."
+      ],
+      "apple_app_privacy_from_google_mobile_ads": [
+        {
+          "data_type": "Coarse Location",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"],
+          "note": "IP-derived general location, and coarse location only if the system permission exists. This game's AdMob plugin does not request location permission. Do not declare Precise Location."
+        },
+        {
+          "data_type": "Device ID",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"],
+          "linked_to_identity": "Yes, unless the archived privacy report says otherwise",
+          "used_for_tracking": "Yes. Google's Mobile Ads privacy manifest declares device-ID tracking. Confirm against the privacy report of the archived build."
+        },
+        {
+          "data_type": "Product Interaction",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"],
+          "note": "App launch, taps, and similar interaction data described by Google."
+        },
+        {
+          "data_type": "Advertising Data",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"],
+          "note": "Advertisements the player has seen."
+        },
+        {
+          "data_type": "Crash Data",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"]
+        },
+        {
+          "data_type": "Performance Data",
+          "collected": true,
+          "purposes": ["Third-Party Advertising", "Analytics"],
+          "note": "Launch time, hang rate, and energy usage, as described by Google."
+        }
+      ],
+      "play_store": {
+        "one_more": "Do not file Play Data safety for ONE MORE. The validated game is iPhone-only and has no Android advertising build.",
+        "privacy_policy_url": "https://cruxhorizon.com/games/privacy",
+        "developer_website": "https://cruxhorizon.com",
+        "contains_ads": "Yes",
+        "advertising_id": "Not applicable to ONE MORE. This iPhone game has no Android advertising build. Answer yes only for a later Android build that actually ships the Google Mobile Ads SDK and requests the advertising ID.",
+        "designed_for_children": "No",
+        "data_safety_collects_or_shares": "Yes",
+        "encrypted_in_transit": "Yes. Google states that Google Mobile Ads SDK data is encrypted in transit with TLS. Answer yes only while that remains the app's only off-device collection.",
+        "account_creation": "No",
+        "deletion": "The game has no account. On-device scores and settings are removed by clearing app data or uninstalling, subject to device backups. For information emailed to Crux Horizon, players request deletion at support@cruxhorizon.com. Crux Horizon cannot delete data held only by Google.",
+        "ephemeral": "No. Do not mark Google Mobile Ads data as processed ephemerally.",
+        "data_types": [
+          {
+            "type": "Location > Approximate location",
+            "collected": true,
+            "shared": true,
+            "optional": false,
+            "purposes": ["Advertising or marketing", "Analytics", "Fraud prevention, security, and compliance"],
+            "note": "Declare because the SDK uses the IP address to estimate general location. Do not declare Precise location."
+          },
+          {
+            "type": "App activity > App interactions",
+            "collected": true,
+            "shared": true,
+            "optional": false,
+            "purposes": ["Advertising or marketing", "Analytics"],
+            "note": "App launch, taps, and ad interactions, including video views, as described by Google."
+          },
+          {
+            "type": "App info and performance > Crash logs",
+            "collected": true,
+            "shared": true,
+            "optional": false,
+            "purposes": ["Advertising or marketing", "Analytics"]
+          },
+          {
+            "type": "App info and performance > Diagnostics",
+            "collected": true,
+            "shared": true,
+            "optional": false,
+            "purposes": ["Advertising or marketing", "Analytics"],
+            "note": "Performance data such as launch time, hang rate, and energy usage."
+          },
+          {
+            "type": "Device or other IDs",
+            "collected": true,
+            "shared": true,
+            "optional": false,
+            "purposes": ["Advertising or marketing", "Analytics", "Fraud prevention, security, and compliance"],
+            "note": "Advertising ID, app set ID, and other device identifiers the SDK collects. Players can reset or delete the advertising ID in Android settings. Collection still occurs when the SDK runs. There is no Crux Horizon account identifier."
+          }
+        ],
+        "consent_note": "Where UMP requires a choice, ads do not initialize until status is NOT_REQUIRED or OBTAINED. OBTAINED includes a choice to refuse personalized ads, after which ads may still be requested. Do not answer that all SDK collection is optional."
+      },
+      "ios_purchase_questions": {
+        "applies_when": "Only when the submitted game offers a purchase. ONE MORE does not. Do not declare an in-app purchase for ONE MORE.",
+        "one_more": "No purchases and no subscriptions.",
+        "subscription": "No"
+      }
+    },
+    "local_only_game": {
+      "use_for": "A Crux Machine game with no advertising SDK, no purchase SDK, no account, and no data sent off the device. MACHINE 3877: NEON REACTOR matches this profile in the builds reviewed on 2026-12-11. The Godot pinball prototype matches it for session play only.",
+      "app_store_privacy_url": "https://cruxhorizon.com/games/privacy",
+      "uses_idfa": "No",
+      "contains_ads": "No",
+      "kids_category": "No",
+      "apple_data_collection": "Data Not Collected, while the submitted binary still has no network analytics, ads, or account SDK. On-device preferences and a local diagnostic log are not collection if they are never transmitted.",
+      "play_data_safety": "No, the app does not collect or share the required user data types, on the same condition.",
+      "play_advertising_id": "No",
+      "purchases": "No"
+    }
+  },
+  "material_change_examples": [
+    "Adding a mediation network, banner, interstitial, app-open, or native ad",
+    "Adding analytics, crash reporting, cloud saves, an account, or an online leaderboard",
+    "Adding Play Billing or any purchase on a platform that this policy says has none",
+    "A Google SDK disclosure that adds a data category this policy does not describe",
+    "A change in the law that affects the rights or contact section"
+  ],
+  "not_a_new_policy": [
+    "A new Crux Machine game that follows framework_rules",
+    "New AdMob app IDs and ad units in the same publisher account",
+    "A local-only Crux Machine game with no third-party SDK",
+    "Moving a game's in-app link from the legacy MACHINE 3876 URL to https://cruxhorizon.com/games/privacy"
+  ]
+}

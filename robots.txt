@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /games/crux-machine-framework.json
 
 Sitemap: https://cruxhorizon.com/sitemap.xml

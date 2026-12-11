@@ -3,3 +3,8 @@
 # and are not rewritten by Cloudflare Pages HTML Pretty URLs under /v/.
 /v/v1/*  /vial-link/v1/  200
 /v/*     /vial-link/unsupported/  200
+
+# Former per-game Crux Machine policy. Preserve the URL.
+/products/machine-3876/privacy.html  /games/privacy  301
+/products/machine-3876/privacy/      /games/privacy  301
+/products/machine-3876/privacy       /games/privacy  301

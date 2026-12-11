@@ -13,3 +13,13 @@
   Content-Type: application/json
   Cache-Control: public, max-age=300
   X-Content-Type-Options: nosniff
+
+/app-ads.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+
+/games/crux-machine-framework.json
+  Content-Type: application/json
+  X-Robots-Tag: noindex
+  X-Content-Type-Options: nosniff
