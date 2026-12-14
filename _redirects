@@ -8,3 +8,8 @@
 /products/machine-3876/privacy.html  /games/privacy  301
 /products/machine-3876/privacy/      /games/privacy  301
 /products/machine-3876/privacy       /games/privacy  301
+
+# App Store Connect marketing URL has no trailing slash. Serve the product
+# page there. The target is the real index file; the privacy rules above stay
+# more specific and are listed first.
+/products/machine-3876  /products/machine-3876/index.html  200
