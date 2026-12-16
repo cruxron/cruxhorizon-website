@@ -303,7 +303,7 @@
         <p class="intro">
           This policy explains how CRUX HORIZON PTY LTD (“Crux Horizon”) handles information for Crux Machine games, including local play data and, where a game shows advertisements, processing by Google AdMob.
         </p>
-        <p class="effective-date">Last updated: 11 December 2026</p>
+        <p class="effective-date">Last updated: 16 December 2026</p>
       </div>
     </section>
 
@@ -339,7 +339,7 @@
           </p>
           <h3>MACHINE 3876: ONE MORE</h3>
           <p>
-            ONE MORE is a portrait arcade game for iPhone. Play runs on the device, including offline. There is no Crux Horizon account, no publisher analytics, and no Crux Horizon online leaderboard. The game stores the current run, settings, initials, and a local top-10 list on the device. At Game Over you can start again immediately or, when one is available, watch an optional Google AdMob rewarded advertisement to continue the same run. ONE MORE does not offer purchases or subscriptions. It does not show banner, interstitial, or app-open advertisements, and it does not include Android advertising.
+            ONE MORE is a portrait arcade game for iPhone and Android. Play runs on the device, including offline. There is no Crux Horizon account, no publisher analytics, and no Crux Horizon online leaderboard. The game stores the current run, settings, initials, and a local top-10 list on the device. At Game Over you can start again immediately or, when one is available, watch an optional Google AdMob rewarded advertisement to continue the same run. ONE MORE does not offer purchases or subscriptions. It does not show banner, interstitial, or app-open advertisements.
           </p>
           <h3>MACHINE 3877: NEON REACTOR</h3>
           <p>
@@ -364,11 +364,14 @@
           </p>
           <p>Where ONE MORE stores data on the device, that can include:</p>
           <ul>
-            <li>the current run, so play can resume on that iPhone;</li>
+            <li>the current run, so play can resume on that device;</li>
             <li>a local top-10 list, including score, wave, and the three-letter initials you choose to enter;</li>
             <li>initials remembered so a later entry can be prefilled; and</li>
             <li>settings kept on the device, including sound, music, haptics, reduced motion, high contrast, colour-blind symbols, and whether the tutorial has been seen.</li>
           </ul>
+          <p>
+            If Android backup is turned on for the device, Android may copy the on-device run, scores, settings, and consent record into that user's own Google account backup. Crux Horizon does not receive that copy and cannot delete it. The user controls it in Android backup settings.
+          </p>
           <p>
             Where NEON REACTOR stores data on the device, that can include audio volume and mute preferences, and a local diagnostic log. The session score is kept in the running game and is not uploaded.
           </p>
@@ -386,6 +389,18 @@
           </p>
           <p>
             On iPhone, ONE MORE uses that SDK for an optional rewarded video at Game Over. The control is <strong>Rewarded Continue</strong>. Watching the advertisement through to the reward, then closing it, can continue the same run under the game’s rules. You can decline and choose <strong>Play Again</strong>. ONE MORE does not show banner, interstitial, or app-open advertisements. The Google Mobile Ads SDK is not started, and a rewarded advertisement is not requested, until Google’s User Messaging Platform allows an ad request. When consent permits that request, the SDK can preload the optional advertisement before you choose to watch it. Mediation is turned off.
+          </p>
+          <p>
+            On Android, ONE MORE asks for a date of birth before any advertising software starts. The date itself is not saved and is not sent to Crux Horizon or to Google. The device keeps the completed age and the date of the answer, or, if the player is already 18 or older, only that fact. Android backup and device transfer leave that record out. You can skip the question. Skipping it, a date the game cannot use, a device region it cannot read while the player is under 18, or an age below the threshold for the device region means the advertising software does not start and no advertisement is requested. That threshold is 13 in some regions and higher in others. Play does not depend on the question or on an advertisement.
+          </p>
+          <p>
+            When the age check allows advertising, ONE MORE uses the Rewarded Continue placement and Google Mobile Ads SDK 25.5.0. Every advertisement request is limited to general-audience content. A player under 18 also receives Google’s teen advertising treatment, which disables personalised ads and remarketing on those requests. The build declares the Advertising ID permission and does not remove it. The SDK is not started, and a rewarded advertisement is not requested, until that age check has allowed advertising, Google’s User Messaging Platform has updated consent for that session, any required form has closed without error, and Google reports that an ad request is allowed. A consent or form error does not request an advertisement and does not reuse an earlier session. When a request is allowed, the SDK can preload the optional advertisement before you choose to watch it. The Android build does not show Apple’s tracking prompt.
+          </p>
+          <p>
+            Google’s disclosure for this SDK version says that, once collection occurs, the SDK collects and shares data automatically for advertising, analytics, and fraud prevention. Google states that this data is encrypted in transit. It is not limited to a single real-time request held only in memory. The disclosed data is an IP address, which may be used to estimate general location; product interactions, including app launch, taps, and video views; diagnostic information, including crash logs, app launch time, hang rate, and energy usage; and device and account identifiers. The advertising ID and the app set ID identify a device or an app. Where applicable, the SDK also collects other identifiers related to a signed-in account on the device. Play treats an account identifier as a user ID even when the game did not create the account. ONE MORE does not create a Crux Horizon account, and that fact does not remove those device-account identifiers from the disclosure. The game does not ask for a name, email address, or precise location, and Crux Horizon does not receive a copy of these identifiers. Google’s description of the technologies used on partner sites is at <a class="contact-link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.
+          </p>
+          <p>
+            Android advertising ID collection is optional. You can reset or delete that identifier in Android settings. That changes later collection of the advertising ID. It does not delete historical advertising data Google already holds. It does not turn off collection of the app set ID, identifiers related to a signed-in account on the device, IP-derived location, product interactions, or diagnostics. Those categories are not covered by a control that every user, in every region, can use to refuse them. Where Google does not require a consent form, an allowed ad request can still lead to that collection. Declining the rewarded advertisement does not remove gameplay.
           </p>
           <p>
             NEON REACTOR does not include the Google Mobile Ads SDK in the builds reviewed for this policy, and it does not request advertisements.
@@ -413,13 +428,16 @@
         <section class="policy-section" aria-labelledby="consent">
           <h2 id="consent">Consent, tracking, and withdrawing permission</h2>
           <p>
-            ONE MORE uses Google’s User Messaging Platform so the privacy and consent messages configured in AdMob can be shown where they are required. The game contacts that platform during the session. It does not start the Google Mobile Ads SDK or load an advertisement until the consent update has finished and Google reports that an ad request is allowed. If a choice is required and has not been recorded, advertisements are not requested. A recorded choice can include a refusal of personalized ads. After that refusal, Google may still provide non-personalized or limited ads, and the game may still request a rewarded advertisement.
+            ONE MORE uses Google’s User Messaging Platform so the privacy and consent messages configured in AdMob can be shown where they are required. On iPhone, ONE MORE contacts that platform during the session. On Android, it makes that contact only after the age check has allowed advertising. It does not start the Google Mobile Ads SDK or load an advertisement until the consent update has finished and Google reports that an ad request is allowed. If a choice is required and has not been recorded, advertisements are not requested. A recorded choice can include a refusal of personalized ads. After that refusal, Google may still provide non-personalized or limited ads, and the game may still request a rewarded advertisement.
           </p>
           <p>
             Where Google requires a way to change that choice, ONE MORE shows <strong>Ad Choices</strong> in Settings. The entry is hidden when Google does not require it. Choosing it opens Google’s privacy options form. When you close the form, the game discards any loaded advertisement and reads the consent status again.
           </p>
           <p>
             Apple’s tracking permission is separate from Google’s consent message. An advertising build of ONE MORE can include this App Tracking Transparency usage description: “If you allow tracking, Google can use your device identifier to personalize and measure optional ads. You can play and continue without allowing tracking.” Settings shows <strong>Tracking Permission</strong> only while Apple has not yet recorded a choice and an ad request is allowed. That button asks Apple to present the system prompt. It does not change a Google consent choice, and it is not shown after you allow or refuse. You can review the choice later under iPhone Settings → Privacy &amp; Security → Tracking. Refusal does not remove gameplay and does not change an available continue.
+          </p>
+          <p>
+            On Android there is no App Tracking Transparency prompt. Where a choice is required, ONE MORE uses the European consent message or the US state privacy message already published for Android in AdMob. Ad Choices appears in Settings only when Google says privacy options are required. Changing that choice discards a loaded advertisement. Those choices apply where Google requires a message. They are not a universal opt-out of the data listed above. Refusal does not remove gameplay. Where a rewarded continue is offered, that continue still depends on an advertisement loading.
           </p>
           <p>
             Google’s current ad controls are at
@@ -473,7 +491,7 @@
           </p>
           <h3>United States state privacy laws</h3>
           <p>
-            Crux Horizon does not sell personal information for money and does not operate its own advertising exchange. Where a game shows ads, Google may use device and advertising data to deliver and measure ads, including personalized ads if you allow them. Some state laws treat that kind of advertising use as sharing or as a sale. You can refuse or withdraw that permission with the controls in this policy, including Ad Choices where it is shown, App Tracking Transparency, and the advertising settings on your device and Google account.
+            Crux Horizon does not sell personal information for money and does not operate its own advertising exchange. Where a game shows ads, Google may use device and advertising data to deliver and measure ads, including personalized ads if you allow them. Some state laws treat that kind of advertising use as sharing or as a sale. You can refuse or withdraw that permission with the controls in this policy, including Ad Choices where it is shown, App Tracking Transparency, the Android advertising-ID setting, and the advertising settings on your device and Google account. On Android, the advertising-ID setting controls later use of that identifier. It does not delete information Google already holds.
           </p>
           <p>
             Depending on your state, you may have rights to know, access, delete, and correct personal information Crux Horizon holds about you, and to appeal a decision on a request. Email
@@ -494,6 +512,9 @@
           </p>
           <p>
             Advertising information held by Google is retained under Google’s policies. Crux Horizon cannot delete data stored only in Google’s advertising systems. Records of an App Store or Google Play download are handled by that store.
+          </p>
+          <p>
+            Email <a class="contact-link" href="mailto:support@cruxhorizon.com">support@cruxhorizon.com</a> to ask Crux Horizon to delete personal information you sent directly to the company, such as a support request. That mechanism covers information Crux Horizon received. It does not cover advertising data the Google Mobile Ads SDK has shared with Google, and ONE MORE does not provide a way to request deletion of that SDK data. Resetting or deleting the Android advertising ID changes later collection of that identifier. It does not delete historical advertising data. Uninstalling ONE MORE or clearing its app data removes the local run, scores, settings, and advertising-eligibility record from the device. The date of birth is not kept. Crux Horizon cannot delete copies that exist only on the device.
           </p>
         </section>
 
