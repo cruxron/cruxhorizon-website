@@ -1867,12 +1867,13 @@
         gap: 14px;
         overflow-x: auto;
         scroll-snap-type: x mandatory;
+        justify-content: flex-start;
         padding-bottom: 8px;
       }
 
       .vialvault-page .phone-rail > li {
         flex: 0 0 74%;
-        scroll-snap-align: center;
+        scroll-snap-align: start;
       }
 
       .vialvault-page .container {
@@ -2628,13 +2629,14 @@
         gap: 14px;
         overflow-x: auto;
         scroll-snap-type: x mandatory;
+        justify-content: flex-start;
         padding-bottom: 8px;
         max-width: none;
       }
 
       .vialvault-calculator-page .phone-rail > li {
         flex: 0 0 74%;
-        scroll-snap-align: center;
+        scroll-snap-align: start;
       }
 
       .websites-page h1 {
