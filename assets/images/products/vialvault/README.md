@@ -8,13 +8,16 @@ mock interfaces or placeholder images.
 | File | Source | Use |
 | --- | --- | --- |
 | `app-icon.png` / `app-icon.webp` | Google Play 512×512 store icon | Hero icon, Open Graph |
-| `screenshot-dashboard.png` / `.webp` | App Store `01_home_dashboard.png`, resized to 720 px wide | Homepage and product hero |
-| `screenshot-inventory.png` / `.webp` | App Store `02_inventory_active_reserve.png` | Product gallery |
-| `screenshot-schedule.png` / `.webp` | App Store `03_schedule_reminders.png` | Product gallery |
-| `screenshot-calculator.png` / `.webp` | App Store `04_dose_calculator.png` | Product gallery |
-| `screenshot-pro.png` / `.webp` | App Store `05_vialvault_pro_paywall.png` | Product gallery |
+| `screenshot-dashboard.png` / `.webp` | Corrective capture, resized to 720 px wide | Homepage and product hero |
+| `screenshot-inventory.png` / `.webp` | Corrective capture | Product gallery |
+| `screenshot-schedule.png` / `.webp` | Corrective capture | Product gallery |
+| `screenshot-pro.png` / `.webp` | Released-app Australian storefront paywall, resized to 720 px wide | Product gallery |
 
-These are the public store screens released with the app. They use sample records. Do not replace them with unreleased builds or with screenshots that contain a real customer’s data.
+The records visible in the dashboard, inventory, and schedule screens are
+fictional Sample A and Sample B records. They are not a customer account. The
+Pro screenshot keeps the existing Australian storefront prices. The calculator
+gallery frame is held from this first website set. Do not replace these files
+with unreleased builds or with screenshots that contain a real customer’s data.
 
 ## Intended assets
 
